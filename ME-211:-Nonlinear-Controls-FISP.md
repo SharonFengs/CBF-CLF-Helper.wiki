@@ -1,4 +1,4 @@
-#Proposal
+# Control Barrier Function Based Vehicle Motion Planning
 ## Abstract
 Safety constrains are critical to autonomous vehicle motion planning, and it may cause severe outcomes such as crash if the system failed to meet certain hard constrains. Sometimes, the safety constrains and the control objectives of the system could be conflicted. One approach to guarantee the safety of a system under control is to use Control Barrier Functions (CBF), which can be synthesized with Control Lyapunov Functions (CLF) through quadratic program (QP).
 The objective of this project is to first review and summarize the theory of CLF, CBF and QP, then illustrate the theoretical methods that key reference papers used to construct CLF-CBF-based QP through several simulated examples. Given full knowledge of the map, the goal of the simulation is to control a vehicle moving toward a target location while avoiding obstacles on the path.
